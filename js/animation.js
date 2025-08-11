@@ -74,7 +74,7 @@ gsap.utils
     gsap.to(el, {
       scrollTrigger: {
         trigger: el,
-        start: "top 85%", // jab element 85% viewport pe aaye
+        start: "top 85%",
         toggleActions: "play none none reverse",
       },
       opacity: 1,
@@ -84,49 +84,40 @@ gsap.utils
     });
   });
 
-// Step 1: Set initial state
 gsap.set(".eventListWrap__rightTitle > *, .eventCard", {
   opacity: 0,
   y: 40,
 });
 
-// Step 2: Timeline with ScrollTrigger
 let tl = gsap.timeline({
   scrollTrigger: {
     trigger: ".eventListWrap",
-    start: "top 80%", // when section hits 80% viewport
+    start: "top 80%",
     toggleActions: "play none none none",
   },
 });
 
-// Animate title first
 tl.to(".eventListWrap__rightTitle > *", {
   opacity: 1,
   y: 0,
   ease: "power3.out",
   duration: 0.6,
   stagger: 0.1,
-})
-
-  // Then animate event cards
-  .to(
-    ".eventCard",
-    {
-      opacity: 1,
-      y: 0,
-      ease: "power3.out",
-      duration: 0.6,
-      stagger: 0.2,
-    },
-    "+=0.2"
-  ); // little delay after title
+}).to(
+  ".eventCard",
+  {
+    opacity: 1,
+    y: 0,
+    ease: "power3.out",
+    duration: 0.6,
+    stagger: 0.2,
+  },
+  "+=0.2"
+);
 
 // =========================================================
 
-// Animate labels with a float-in effect
-// Bounce-in at the same position
 gsap.registerPlugin(ScrollTrigger, SplitText, TextPlugin);
-// Bounce-in labels on scroll
 gsap.utils.toArray(".label").forEach((label) => {
   gsap.from(label, {
     scale: 0,
@@ -135,14 +126,13 @@ gsap.utils.toArray(".label").forEach((label) => {
     ease: "bounce.out",
     scrollTrigger: {
       trigger: label,
-      start: "top 80%", // start animating when 80% of viewport height is reached
+      start: "top 80%",
       toggleActions: "play none none reverse",
     },
   });
 });
 
 document.querySelectorAll(".side-text").forEach((el) => {
-  // Split into characters
   let split = new SplitText(el, { type: "chars" });
 
   gsap.from(split.chars, {
