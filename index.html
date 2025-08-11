@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <!-- header section start -->
+    <header class="header" id="fixedHeader">
+      <div class="container navbar">
+        <ul class="navbar__left">
+          <li class="hasSubmenu">
+            <a href="#" class="nav-link" aria-label="Explore"
+              >Explore <img src="./image/arrowDown.png" class="" />
+            </a>
+            <div class="submenu">
+              <ul class="submenuList">
+                <li><a href="#">Explore 1</a></li>
+                <li><a href="#">Explore 2</a></li>
+                <li><a href="#">Explore 3</a></li>
+                <li><a href="#">Explore 4</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="hasSubmenu">
+            <a href="#" class="nav-link" aria-label="Explore"
+              >Happening <img src="./image/arrowDown.png" class="" />
+            </a>
+            <div class="submenu">
+              <ul class="submenuList">
+                <li><a href="#">Happening 1</a></li>
+                <li><a href="#">Happening 2</a></li>
+                <li><a href="#">Happening 3</a></li>
+                <li><a href="#">Happening 4</a></li>
+              </ul>
+            </div>
+          </li>
+
+          <li>
+            <a href="#" class="nav-link" aria-label="Join Our Community"
+              >Join Our Community</a
+            >
+          </li>
+          <li>
+            <a href="#" class="nav-link" aria-label="About Us">About Us</a>
+          </li>
+        </ul>
+
+        <div class="navbar__right">
+          <div class="search-box">
+            <button class="searchbtn">
+              <img src="./image/searchIcon.png" />
+            </button>
+            <input id="search" type="text" placeholder="Search" />
+          </div>
+          <a href="#" class="tagline">Feeling thirsty?</a>
+          <button class="btn btn-green" data-label="Bar Crawl Map">
+            <span class="btnspan">Bar Crawl Map</span>
+          </button>
+          <!-- <button class="theme-toggle" onclick="toggleTheme()">🌙</button> -->
+        </div>
+      </div>
+    </header>
+
+    <!-- hero section start -->
+    <section class="heroSection">
+      <div class="heroSection__container">
+        <video class="videoPlayer" id="myVideo" playsinline muted loop>
+          <source src="./image/yck-intro-compressed.mp4" type="video/mp4" />
+          <source src="./image/yck-intro-compressed.mp4" type="video/ogg" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <div class="heroSection__overlay">
+        <div class="container herocontent">
+          <div class="herocontentIn">
+            <div class="herocontent__title">
+              <h1 id="heading">Discover the heart of</h1>
+              <div class="herocontent__flextitle">
+                <h1>Sydney</h1>
+                <div class="playbtn" onclick="toggleVideo()">
+                  <img src="./image/Polygon.png" id="playIcon" />
+                </div>
+                <h1>Sydney</h1>
+              </div>
+            </div>
+            <p class="herocontent__text">
+              YCK Laneways is your go-to destination for vibrant bars, eclectic
+              eateries, and unforgettable events. Dive into a world where every
+              corner offers a new experience waiting to be explored.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="container btncommunity">
+        <a href="#" class="joincummunity">
+          <img src="./image/join.png" alt="joincummunity" class="textimg" />
+          <span class="greencircle">
+            <img src="./image/arrowbig.png" alt="joincummunity arrow" />
+          </span>
+        </a>
+      </div>
+    </section>
+    <!-- hero section end -->
+
+    <!-- upcoming Event start -->
+    <section class="upcomingSection">
+      <div class="container">
+        <div class="upcomingEvent">
+          <div class="upcomingEvent__left">
+            <div class="upcomingEvent__eventImage">
+              <img src="./image/btnbg.png" />
+            </div>
+            <div class="upcomingEvent__content">
+              <span class="feature">FEATURE EVENT</span>
+              <div class="dateExhi">
+                <span>JAN 3</span>
+                <span class="circle"></span>
+                <span>EXHIBITION</span>
+              </div>
+              <h2 class="upcomingEvent__title">
+                <span class="bounceOut">YCK</span>
+                <span class="bold">Block party 2025</span>
+              </h2>
+              <p class="upcomingEvent__Description">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Suspendisse varius enim in eros.
+              </p>
+              <a href="#" class="entBtn">See event</a>
+            </div>
+          </div>
+          <div class="upcomingEvent__Right">
+            <div class="eventListWrap">
+              <div class="eventListWrap__rightTitle">
+                <span>Upcoming</span>
+                <h3>Events</h3>
+              </div>
+              <div class="eventListWrap__list">
+                <div class="eventCard">
+                  <div class="eventCardLeft">
+                    <div class="dateExhi">
+                      <span>JAN 3</span>
+                      <span class="circle"></span>
+                      <span>EXHIBITION</span>
+                    </div>
+                    <h4>The night is young</h4>
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                  </div>
+                  <div class="eventCardRight">
+                    <img src="./image/event.png" alt="event" />
+                  </div>
+                </div>
+                <div class="eventCard">
+                  <div class="eventCardLeft">
+                    <div class="dateExhi">
+                      <span>JAN 3</span>
+                      <span class="circle"></span>
+                      <span>EXHIBITION</span>
+                    </div>
+                    <h4>The night is young</h4>
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                  </div>
+                  <div class="eventCardRight">
+                    <img src="./image/event.png" alt="event" />
+                  </div>
+                </div>
+                <div class="eventCard">
+                  <div class="eventCardLeft">
+                    <div class="dateExhi">
+                      <span>JAN 3</span>
+                      <span class="circle"></span>
+                      <span>EXHIBITION</span>
+                    </div>
+                    <h4>The night is young</h4>
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                  </div>
+                  <div class="eventCardRight">
+                    <img src="./image/event.png" alt="event" />
+                  </div>
+                </div>
+                <div class="eventCard">
+                  <div class="eventCardLeft">
+                    <div class="dateExhi">
+                      <span>JAN 3</span>
+                      <span class="circle"></span>
+                      <span>EXHIBITION</span>
+                    </div>
+                    <h4>The night is young</h4>
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                  </div>
+                  <div class="eventCardRight">
+                    <img src="./image/event.png" alt="event" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- upcoming Event end -->
+
+    <!-- expolre section start -->
+    <section class="exploreSection">
+      <div class="container">
+        <h2 class="exploreSection__title side-text">EXPLORE LANEWAY</h2>
+
+        <div class="exploreSection__wrap">
+          <div class="label big-feeds">BIG FEEDS</div>
+          <div class="label roof-top">ROOFTOP DRINKS</div>
+          <div class="label sunday-chill">SUNDAY CHILL</div>
+          <div class="label date-night">DATE-NIGHT</div>
+          <div class="label dj-sets">DJ SETS</div>
+          <div class="label after-work">AFTER-WORK DRINKS</div>
+          <div class="label live-loud">LIVE &amp; LOUD</div>
+          <div class="label sunday-chill1">SUNDAY CHILL</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- expolre section start -->
+
+    <!-- scripts  -->
+    <script src="./js/toggleTheme.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/TextPlugin.min.js"></script>
+    <script src="./js/animation.js"></script>
+  </body>
+</html>

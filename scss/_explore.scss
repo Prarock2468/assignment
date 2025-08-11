@@ -1,0 +1,90 @@
+.exploreSection {
+  &__title {
+    font-size: rem(100);
+    font-weight: 700;
+    line-height: 100%;
+    color: var(--text);
+    text-align: center;
+  }
+  &__wrap {
+    height: rem(1020);
+    max-width: rem(992);
+    margin: auto;
+    position: relative;
+    .label {
+      position: absolute;
+      border-radius: rem(50);
+      font-weight: bold;
+      color: var(--blacktext);
+
+      white-space: nowrap;
+      display: block;
+      &.big-feeds {
+        top: 0;
+        background-color: var(--primary);
+        transform: rotate(-10.58deg);
+        font-size: rem(45);
+        padding: rem(12) rem(25);
+      }
+      &.dj-sets {
+        bottom: 30%;
+        left: 30%;
+        background-color: var(--texthite);
+        transform: rotate(-5.58deg);
+        font-size: rem(25);
+        padding: rem(12) rem(25);
+        backdrop-filter: blur(10px);
+      }
+      &.sunday-chill1 {
+        bottom: 20%;
+        right: 5%;
+        background-color: var(--primary);
+        transform: rotate(-10.58deg);
+        font-size: rem(45);
+        padding: rem(12) rem(25);
+      }
+      &.sunday-chill {
+        top: 20%;
+        left: 20%;
+        background-color: var(--texthite);
+        transform: rotate(10.58deg);
+        font-size: rem(36);
+        padding: rem(12) rem(25);
+      }
+      &.live-loud {
+        top: 50%;
+        right: 0%;
+        background-color: #e86225;
+        transform: rotate(13.58deg);
+        font-size: rem(36);
+        padding: rem(12) rem(25);
+      }
+      &.date-night {
+        top: 50%;
+        left: 0%;
+        background-color: #ee333e;
+        transform: rotate(-13.58deg);
+        font-size: rem(36);
+        padding: rem(12) rem(25);
+      }
+      &.after-work {
+        top: 20%;
+        right: 20%;
+        background-color: #35ed4f;
+        transform: rotate(-13.58deg);
+        font-size: rem(14);
+        padding: rem(12) rem(25);
+      }
+      &.roof-top {
+        top: -2%;
+        right: 10%;
+        background-color:#888888;
+        transform: rotate(6.58deg) !important;
+        font-size: rem(22);
+        color: var(--texthite);
+        padding: rem(12) rem(25);
+      }
+    }
+    
+  }
+}

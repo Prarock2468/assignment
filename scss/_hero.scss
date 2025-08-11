@@ -1,0 +1,137 @@
+.heroSection {
+  position: relative;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  &__container {
+    width: 100%;
+    height: 100%;
+    top: 0;
+    .videoPlayer {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+  &__overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    padding-bottom: 80px;
+
+    background: linear-gradient(180deg, rgb(0 0 0 / 41%) 0%, #000000 100%);
+    .herocontent {
+      position: relative;
+      height: 100%;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: end;
+      .herocontentIn {
+        text-align: center;
+      }
+      &__title {
+        h1 {
+          color: var(--texthite);
+          font-size: rem(93);
+          line-height: rem(93);
+          font-weight: 500;
+          text-transform: uppercase;
+        }
+      }
+      &__flextitle {
+        display: flex;
+        gap: 15px;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+        margin-top: 15px;
+      }
+      &__text {
+        font-size: rem(16);
+        font-weight: 400;
+        max-width: 794px;
+        margin: auto;
+        color: var(--texthite);
+      }
+    }
+    .playbtn {
+      height: 93px;
+      width: 219px;
+      border: 2px solid #d9d9d9;
+      border-radius: 73px;
+      background-image: url("../image/btnbg.png");
+      background-position: top 42% center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      margin-top: 10px;
+    }
+    .pousevideo {
+      transform: scale(1);
+      transition: 0.3s all ease-in-out;
+    }
+    .playvideo {
+      opacity: 0;
+      transform: scale(10);
+      transition: 0.3s all ease-in-out;
+    }
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.btncommunity {
+  position: relative;
+  .joincummunity {
+    position: absolute;
+    bottom: 70px;
+    right: 0;
+    height: 170px;
+    width: 170px;
+    border-radius: 50%;
+    .textimg {
+      animation: spin 8s linear infinite;
+      height: 170px;
+      width: 170px;
+    }
+    span {
+      height: 130px;
+      width: 130px;
+      background-color: var(--primary);
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      transition: 0.3s all;
+
+      img {
+        height: 66px;
+        width: 66px;
+        transition: 0.3s all;
+      }
+    }
+
+    &:hover {
+      span {
+        background-color: #fff;
+        img {
+          transform: rotate(20deg);
+        }
+      }
+    }
+  }
+}

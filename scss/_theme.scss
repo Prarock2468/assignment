@@ -1,0 +1,50 @@
+@import "../fonts/stylesheet.css";
+$base-font-size: 16px;
+
+// Breakpoints
+$breakpoints: (
+  xs: 480px,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1400px,
+);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --bg: #ffffff;
+  --text: #111827;
+  --blacktext: #000;
+  --texthite: #fff;
+  --fontMonst: "Montserrat";
+  --fontDin: "D-DIN";
+  --primary: #35ed4f;
+  --blackbtn:#1A1A1A;
+}
+
+.dark {
+  --bg: #000;
+  --text: #e5e7eb;
+}
+html{
+  scroll-behavior: smooth;
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.25s ease, color 0.25s ease;
+  font-family: var(--fontDin);
+}
+p {
+  font-family: var(--fontMonst);
+}
+.container {
+  max-width: 1280px;
+  width: 90%;
+  margin: auto;
+}

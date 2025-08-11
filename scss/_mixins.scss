@@ -1,0 +1,41 @@
+// Convert px to rem
+
+@function rem($px) {
+  $unitless: if(unitless($px), $px, $px / 1px); // remove px if present
+  @return ($unitless / 16) * 1rem;
+}
+
+// Flexbox center helper
+@mixin flex-center($gap: 0) {
+  display: flex;
+  align-items: center;
+  gap: $gap;
+}
+
+// Button base
+@mixin button-base($bg, $color: #000) {
+  padding: rem(15) rem(32);
+  border: none;
+  border-radius: rem(65);
+  cursor: pointer;
+  font-weight: 600;
+  font-family: var(--fontDin);
+  position: relative;
+  z-index: 0;
+  transition: .3s all;
+  background: $bg;
+  color: $color;
+  
+}
+
+// Responsive breakpoint mixin using map
+
+@mixin respond($size) {
+  @if map-has-key($breakpoints, $size) {
+    @media (max-width: map-get($breakpoints, $size)) {
+      @content;
+    }
+  } @else {
+    @warn "No breakpoint found for #{$size}";
+  }
+}

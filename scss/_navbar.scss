@@ -1,0 +1,167 @@
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1200;
+  transition: 0.3s all ease-in-out;
+  padding: rem(16) rem(0);
+  &.scrolled {
+    background-color: #00000033;
+    backdrop-filter: blur(41px);
+    transition: 0.3s all ease-in-out;
+  }
+  .navbar {
+    @include flex-center(space-between);
+    justify-content: space-between;
+    color: var(--texthite);
+    padding: rem(8) rem(16);
+    flex-wrap: wrap;
+    &__left {
+      @include flex-center(rem(32));
+      flex-wrap: wrap;
+      list-style: none;
+    }
+    &__right {
+      @include flex-center(rem(16));
+      flex-wrap: wrap;
+      list-style: none;
+    }
+
+    .nav-link {
+      text-transform: uppercase;
+      text-decoration: none;
+      font-size: rem(16);
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--texthite);
+      transition: 0.3s all;
+      &:hover {
+        color: var(--primary);
+      }
+    }
+    .hasSubmenu {
+      position: relative;
+      .nav-link {
+        @include flex-center(rem(8));
+        img {
+          transition: 0.3s all;
+        }
+      }
+      .submenu {
+        position: absolute;
+        top: 32px;
+        background-color: var(--blacktext);
+        border-radius: rem(10);
+        height: 0;
+        overflow: hidden;
+        transition: height 0.3s;
+        .submenuList {
+          list-style: none;
+          min-width: 200px;
+          a {
+            font-size: rem(16px);
+            color: var(--texthite);
+            text-transform: uppercase;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s all;
+            display: block;
+            padding: rem(12px) rem(16px);
+            border-bottom: 1px solid #dddddd17;
+            &:hover {
+              color: var(--primary);
+            }
+          }
+        }
+      }
+      &.show {
+        .submenu {
+          height: 175px;
+        }
+        .nav-link {
+          img {
+            transform: rotate(-180deg);
+          }
+        }
+      }
+    }
+    .search-box {
+      padding: rem(8) rem(16);
+      border-radius: rem(50);
+      border: 1px solid #ccc;
+      color: var(--texthite);
+      background-color: #eeeeee33;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      input {
+        background: transparent !important;
+        height: rem(32);
+        outline: none;
+        border: 0;
+        color: var(--texthite);
+        font-size: rem(16);
+        font-family: var(--fontDin);
+        font-weight: 400 !important;
+        &:focus {
+          background-color: transparent;
+        }
+        &::placeholder {
+          color: var(--texthite);
+          font-weight: 400 !important;
+        }
+      }
+      .searchbtn {
+        background: transparent;
+        border: 0;
+        outline: none;
+        height: 18px;
+        img {
+          height: 18px;
+        }
+      }
+    }
+
+    .tagline {
+      text-transform: uppercase;
+      text-decoration: none;
+      font-size: rem(16);
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: var(--texthite);
+      transition: 0.3s all;
+      &:hover {
+        color: var(--primary);
+      }
+    }
+
+    .btn-green {
+      @include button-base(var(--primary));
+      font-size: rem(16);
+      text-transform: uppercase;
+      &:hover {
+        background-color: #fff;
+      }
+    }
+
+    .theme-toggle {
+      @include button-base(var(--primary));
+    }
+
+    @include respond(xxxl) {
+      flex-direction: column;
+      align-items: flex-start;
+
+      &__left,
+      &__right {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+      }
+
+      .search-box input {
+        width: 100%;
+      }
+    }
+  }
+}
